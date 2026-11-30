@@ -1,9 +1,9 @@
 function multiply(a, b, c) {
   return a * b * c;
 }
- console.log(multiply(1 , 2 , 3));
- 
-const convertToSecond (a,b) {
+console.log(multiply(1, 2, 3));
+
+function convertToSecond(a, b) {
   return a * b;
 }
 console.log(convertToSecond(2, 60));
