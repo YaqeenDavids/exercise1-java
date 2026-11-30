@@ -1,20 +1,24 @@
-function multiply(firstNumber, secondNumber, thirdNumber) {
-  return firstNumber * secondNumber * thirdNumber;
+function multiply(a, b, c) {
+  return a * b * c;
 }
-
-const convertToSeconds = function (minutes) {
-  return minutes * 60;
-};
+ console.log(multiply(1 , 2 , 3));
+ 
+const convertToSecond (a,b) {
+  return a * b;
+}
+console.log(convertToSecond(2, 60));
 
 function fahrenheitToCelsius(fahrenheit) {
   return ((fahrenheit - 32) * 5) / 9;
 }
+console.log(fahrenheitToCelsius(100));
 
 function reverseString(text) {
   return text.split("").reverse().join("");
 }
+console.log("Yaqeen");
 
-function countVowels(text) {
+function countVowels(name) {
   const matches = text.match(/[aeiou]/gi);
   return matches ? matches.length : 0;
 }
